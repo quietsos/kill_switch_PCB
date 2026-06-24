@@ -1,0 +1,131 @@
+Add component: Footprint Not Found BEADC2012X105N
+Add component: Footprint Not Found BEADC2012X105N
+Add component: Footprint Not Found 532617003
+Add component: Footprint Not Found TYPE-C-31-M-12
+Add component: Footprint Not Found SAMTEC_MTSW-106-07-L-S-170
+Add component: Footprint Not Found HRS_U.FL-R-SMT(01)
+Add component: Footprint Not Found HRS_U.FL-R-SMT(01)
+Add component: Footprint Not Found HRS_U.FL-R-SMT(01)
+Add component: Footprint Not Found TE_2336582-1
+Add component: Footprint Not Found SOT50P160X78-3N
+Added Component: Designator=S1(*SW_TS02-66-170-BK-100-LCR-D)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/TS02-66-170-BK-100-LCR-D/Same+Sky/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/TS02-66-170-BK-100-LCR-D/Same+Sky/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Add component: Footprint Not Found RTE0016C
+Added Component: Designator=U8(IC_TXB0108RGYR)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/TXB0108RGYR/Texas+Instruments/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "TXB0108RGYR"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "VQFN-20 Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/TXB0108RGYR/Texas+Instruments/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Add component: Footprint Not Found SOT65P210X110-6N
+Add Pin To Net: Unknown Pin: Pin FL1-1
+Add Pin To Net: Unknown Pin: Pin FL1-2
+Add Pin To Net: Unknown Pin: Pin FL2-1
+Add Pin To Net: Unknown Pin: Pin FL2-2
+Add Pin To Net: Unknown Pin: Pin J1-1
+Add Pin To Net: Unknown Pin: Pin J1-2
+Add Pin To Net: Unknown Pin: Pin J1-3
+Add Pin To Net: Unknown Pin: Pin J1-MP1
+Add Pin To Net: Unknown Pin: Pin J1-MP2
+Add Pin To Net: Unknown Pin: Pin J2-A1_B12
+Add Pin To Net: Unknown Pin: Pin J2-A4_B9
+Add Pin To Net: Unknown Pin: Pin J2-A6
+Add Pin To Net: Unknown Pin: Pin J2-A7
+Add Pin To Net: Unknown Pin: Pin J2-B1_A12
+Add Pin To Net: Unknown Pin: Pin J2-B4_A9
+Add Pin To Net: Unknown Pin: Pin J2-B6
+Add Pin To Net: Unknown Pin: Pin J2-B7
+Add Pin To Net: Unknown Pin: Pin J2-S1
+Add Pin To Net: Unknown Pin: Pin J2-S2
+Add Pin To Net: Unknown Pin: Pin J2-S3
+Add Pin To Net: Unknown Pin: Pin J2-S4
+Add Pin To Net: Unknown Pin: Pin J3-01
+Add Pin To Net: Unknown Pin: Pin J3-02
+Add Pin To Net: Unknown Pin: Pin J3-03
+Add Pin To Net: Unknown Pin: Pin J3-04
+Add Pin To Net: Unknown Pin: Pin J3-05
+Add Pin To Net: Unknown Pin: Pin J3-06
+Add Pin To Net: Unknown Pin: Pin J4-1
+Add Pin To Net: Unknown Pin: Pin J4-2
+Add Pin To Net: Unknown Pin: Pin J4-3
+Add Pin To Net: Unknown Pin: Pin J5-1
+Add Pin To Net: Unknown Pin: Pin J5-2
+Add Pin To Net: Unknown Pin: Pin J5-3
+Add Pin To Net: Unknown Pin: Pin J6-1
+Add Pin To Net: Unknown Pin: Pin J6-2
+Add Pin To Net: Unknown Pin: Pin J6-3
+Add Pin To Net: Unknown Pin: Pin J7-C1
+Add Pin To Net: Unknown Pin: Pin J7-C2
+Add Pin To Net: Unknown Pin: Pin J7-C3
+Add Pin To Net: Unknown Pin: Pin J7-C5
+Add Pin To Net: Unknown Pin: Pin J7-C7
+Add Pin To Net: Unknown Pin: Pin J7-S1
+Add Pin To Net: Unknown Pin: Pin J7-S2
+Add Pin To Net: Unknown Pin: Pin J7-S3
+Add Pin To Net: Unknown Pin: Pin J7-S4
+Add Pin To Net: Unknown Pin: Pin Q4-1
+Add Pin To Net: Unknown Pin: Pin Q4-2
+Add Pin To Net: Unknown Pin: Pin Q4-3
+Added Pin To Net: NetName=User_Button Pin=S1-1
+Added Pin To Net: NetName=User_Button Pin=S1-2
+Added Pin To Net: NetName=GND Pin=S1-3
+Added Pin To Net: NetName=GND Pin=S1-4
+Add Pin To Net: Unknown Pin: Pin U1-1
+Add Pin To Net: Unknown Pin: Pin U1-2
+Add Pin To Net: Unknown Pin: Pin U1-3
+Add Pin To Net: Unknown Pin: Pin U1-4
+Add Pin To Net: Unknown Pin: Pin U1-6
+Add Pin To Net: Unknown Pin: Pin U1-7
+Add Pin To Net: Unknown Pin: Pin U1-8
+Add Pin To Net: Unknown Pin: Pin U1-9
+Add Pin To Net: Unknown Pin: Pin U1-10
+Add Pin To Net: Unknown Pin: Pin U1-11
+Add Pin To Net: Unknown Pin: Pin U1-12
+Add Pin To Net: Unknown Pin: Pin U1-13
+Add Pin To Net: Unknown Pin: Pin U1-14
+Add Pin To Net: Unknown Pin: Pin U1-15
+Add Pin To Net: Unknown Pin: Pin U1-16
+Add Pin To Net: Unknown Pin: Pin U1-17
+Added Pin To Net: NetName=UART_TXD Pin=U8-1
+Added Pin To Net: NetName=VDD_1V8 Pin=U8-2
+Added Pin To Net: NetName=UART_RXD Pin=U8-3
+Added Pin To Net: NetName=UART_RI Pin=U8-4
+Added Pin To Net: NetName=UART_DTR Pin=U8-5
+Added Pin To Net: NetName=FLIGHTMODE Pin=U8-6
+Added Pin To Net: NetName=NetR34_2 Pin=U8-9
+Added Pin To Net: NetName=VDD_1V8 Pin=U8-10
+Added Pin To Net: NetName=GND Pin=U8-11
+Added Pin To Net: NetName=NetR35_2 Pin=U8-12
+Added Pin To Net: NetName=NetU7_33 Pin=U8-15
+Added Pin To Net: NetName=NetU7_7 Pin=U8-16
+Added Pin To Net: NetName=NetU7_6 Pin=U8-17
+Added Pin To Net: NetName=NetU7_10 Pin=U8-18
+Added Pin To Net: NetName=3V3 Pin=U8-19
+Added Pin To Net: NetName=NetU7_11 Pin=U8-20
+Added Pin To Net: NetName=GND Pin=U8-21
+Added Pin To Net: NetName=GND Pin=U8-21_1
+Added Pin To Net: NetName=GND Pin=U8-21_2
+Added Pin To Net: NetName=GND Pin=U8-21_3
+Added Pin To Net: NetName=GND Pin=U8-21_4
+Add Pin To Net: Unknown Pin: Pin U9-1
+Add Pin To Net: Unknown Pin: Pin U9-2
+Add Pin To Net: Unknown Pin: Pin U9-4
+Add Pin To Net: Unknown Pin: Pin U9-5
+Add Pin To Net: Unknown Pin: Pin U9-6
+Add Class Member: Failed to add class member : Component FL1 BLM21PG221SN1D
+Add Class Member: Failed to add class member : Component FL2 BLM21PG221SN1D
+Add Class Member: Failed to add class member : Component J1 53261-7003
+Add Class Member: Failed to add class member : Component J2 TYPE-C-31-M-12
+Add Class Member: Failed to add class member : Component J3 MTSW-106-07-L-S-170
+Add Class Member: Failed to add class member : Component J4 U.FL-R-SMT(01)
+Add Class Member: Failed to add class member : Component J5 U.FL-R-SMT(01)
+Add Class Member: Failed to add class member : Component J6 U.FL-R-SMT(01)
+Add Class Member: Failed to add class member : Component J7 2336582-1
+Add Class Member: Failed to add class member : Component Q4 MMBT3904T
+Added Member To Class: ClassName=MCU Member=Component S1 TS02-66-70-BK-100-LCR-D
+Add Class Member: Failed to add class member : Component U1 BQ25300RTER
+Added Member To Class: ClassName=GSM Member=Component U8 TXB0108RGYR
+Add Class Member: Failed to add class member : Component U9 SMF05CT1G

@@ -1,0 +1,1201 @@
+Added Component: Designator=B1(SIM7600GHR2)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://fcc.report/FCC-ID/2AJYU-8PYA007/4857209.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Geometry.Height"; Value = "3.1mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "SIMCOM"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "SIM7600G-H R2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C1(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C2(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C3(C0805)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C4(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C5(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C6(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C7(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C8(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C9(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C10(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C11(C0805)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C12(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C13(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C14(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C15(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C16(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C17(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C18(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C19(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C20(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C21(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C22(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C23(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C24(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C25(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C26(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C27(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C28(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C29(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C30(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C31(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C32(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C33(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C34(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C35(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C36(TAN-A)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://datasheets.kyocera-avx.com/TCJ.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "4mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "AVX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "TCJ5477M016R0100E"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "581-TCJ5477M016R100E"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/AVX/TCJ5477M016R0100E?qs=hWgE7mdIu5QV3CO1kSXQRw%3D%3D"; VariantName = "[No Variations]"
+Added Component: Designator=C37(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C38(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C39(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C40(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C41(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C42(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C43(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C44(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C45(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C46(TAN-A)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://datasheets.kyocera-avx.com/TCJ.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "4mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "AVX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "TCJ5477M016R0100E"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "581-TCJ5477M016R100E"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/AVX/TCJ5477M016R0100E?qs=hWgE7mdIu5QV3CO1kSXQRw%3D%3D"; VariantName = "[No Variations]"
+Added Component: Designator=C47(TAN-A)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://datasheets.kyocera-avx.com/TCJ.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "4mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "AVX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "TCJ5477M016R0100E"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "581-TCJ5477M016R100E"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/AVX/TCJ5477M016R0100E?qs=hWgE7mdIu5QV3CO1kSXQRw%3D%3D"; VariantName = "[No Variations]"
+Added Component: Designator=C48(TAN-A)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://datasheets.kyocera-avx.com/TCJ.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "4mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "AVX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "TCJ5477M016R0100E"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "581-TCJ5477M016R100E"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/AVX/TCJ5477M016R0100E?qs=hWgE7mdIu5QV3CO1kSXQRw%3D%3D"; VariantName = "[No Variations]"
+Added Component: Designator=C49(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C50(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C51(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C52(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C53(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C54(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C55(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C56(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C57(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C58(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C59(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C60(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C61(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C62(C0201)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C63(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C64(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C65(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C66(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C67(C0603)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GJM1555C1HR10BB01J"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1005 Taiyo Yuden"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/GJM1555C1HR10BB01J/Murata/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=D1(SODFL1608X70N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/MM5Z15VT1G/Onsemi/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "onsemi"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "MM5Z15VT1G"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/MM5Z15VT1G/Onsemi/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=D2(0603D-G)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/LHN974%20RED%20LED%201206/Osram/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Osram"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "LHN974 RED LED 1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/LHN974%20RED%20LED%201206/Osram/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=D3(0603D-B)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/LHN974%20RED%20LED%201206/Osram/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Osram"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "LHN974 RED LED 1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/LHN974%20RED%20LED%201206/Osram/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=D4(0603D-B)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/LHN974%20RED%20LED%201206/Osram/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Osram"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "LHN974 RED LED 1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/LHN974%20RED%20LED%201206/Osram/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=D5(0603D-B)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/LHN974%20RED%20LED%201206/Osram/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Osram"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "LHN974 RED LED 1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/LHN974%20RED%20LED%201206/Osram/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Add component: Footprint Not Found BEADC2012X105N
+Add component: Footprint Not Found BEADC2012X105N
+Add component: Footprint Not Found 532617003
+Add component: Footprint Not Found TYPE-C-31-M-12
+Add component: Footprint Not Found SAMTEC_MTSW-106-07-L-S-170
+Add component: Footprint Not Found HRS_U.FL-R-SMT(01)
+Add component: Footprint Not Found HRS_U.FL-R-SMT(01)
+Add component: Footprint Not Found HRS_U.FL-R-SMT(01)
+Add component: Footprint Not Found TE_2336582-1
+Added Component: Designator=L1(4030 inductor)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.we-online.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.we-online.de/katalog/media/pdf/744043152.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatasheetVersion"; Value = "ver 6, Aug-2010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Inductance"; Value = "1500 µH"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "SMD Inductor, 2-Leads, Body 4.8 x 4.8 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "WE-TPC-4828-MH"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "744043152"; VariantName = "[No Variations]"
+Added Component: Designator=L2(4030 inductor)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.we-online.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.we-online.de/katalog/media/pdf/744043152.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatasheetVersion"; Value = "ver 6, Aug-2010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Inductance"; Value = "1500 µH"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "SMD Inductor, 2-Leads, Body 4.8 x 4.8 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "WE-TPC-4828-MH"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "744043152"; VariantName = "[No Variations]"
+Added Component: Designator=L3(6045)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.we-online.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.we-online.de/katalog/media/pdf/744043152.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatasheetVersion"; Value = "ver 6, Aug-2010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Inductance"; Value = "1500 µH"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "SMD Inductor, 2-Leads, Body 4.8 x 4.8 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "WE-TPC-4828-MH"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "744043152"; VariantName = "[No Variations]"
+Added Component: Designator=L4(6045)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.we-online.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.we-online.de/katalog/media/pdf/744043152.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatasheetVersion"; Value = "ver 6, Aug-2010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Inductance"; Value = "1500 µH"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "SMD Inductor, 2-Leads, Body 4.8 x 4.8 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "WE-TPC-4828-MH"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "744043152"; VariantName = "[No Variations]"
+Added Component: Designator=Q1(TRANS_CSD17581Q3A)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/CSD17581Q3A/Texas+Instruments/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "CSD17581Q3A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "VSONP-8 Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/CSD17581Q3A/Texas+Instruments/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=Q2(TRANS_CSD17581Q3A)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/CSD17581Q3A/Texas+Instruments/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "CSD17581Q3A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "VSONP-8 Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/CSD17581Q3A/Texas+Instruments/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=Q3(TRANS_CSD17581Q3A)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/CSD17581Q3A/Texas+Instruments/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "CSD17581Q3A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "VSONP-8 Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/CSD17581Q3A/Texas+Instruments/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Add component: Footprint Not Found SOT50P160X78-3N
+Added Component: Designator=R1(R0603)
+Added Component: Designator=R2(R0603)
+Added Component: Designator=R3(R0603)
+Added Component: Designator=R4(R0603)
+Added Component: Designator=R5(R0603)
+Added Component: Designator=R6(R0603)
+Added Component: Designator=R7(R0603)
+Added Component: Designator=R8(R0603)
+Added Component: Designator=R9(R0603)
+Added Component: Designator=R10(R0603)
+Added Component: Designator=R11(R0603)
+Added Component: Designator=R12(R0603)
+Added Component: Designator=R13(R0603)
+Added Component: Designator=R14(R0603)
+Added Component: Designator=R15(R0603)
+Added Component: Designator=R16(R0603)
+Added Component: Designator=R17(R0603)
+Added Component: Designator=R18(R0603)
+Added Component: Designator=R19(R0603)
+Added Component: Designator=R20(R0603)
+Added Component: Designator=R21(R0603)
+Added Component: Designator=R22(R0603)
+Added Component: Designator=R23(R0603)
+Added Component: Designator=R24(R0201)
+Added Component: Designator=R25(R0603)
+Added Component: Designator=R26(R0603)
+Added Component: Designator=R27(R0603)
+Added Component: Designator=R28(R0603)
+Added Component: Designator=R29(R0603)
+Added Component: Designator=R30(R0603)
+Added Component: Designator=R31(R0603)
+Added Component: Designator=R32(R0603)
+Added Component: Designator=R33(R0603)
+Added Component: Designator=R34(R0603)
+Added Component: Designator=R35(R0603)
+Add component: Footprint Not Found *SW_TS02-66-170-BK-100-LCR-D
+Added Component: Designator=SW1(5.2 mm × 5.2 mm SW)
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "CPG151101S11"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 3"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 3"; Value = "C41430893"; VariantName = "[No Variations]"
+Added Component: Designator=SW2(5.2 mm × 5.2 mm SW)
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "CPG151101S11"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 3"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 3"; Value = "C41430893"; VariantName = "[No Variations]"
+Add component: Footprint Not Found RTE0016C
+Added Component: Designator=U2(TSOT-23_S5)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/LT1722CS5%23TRMPBF/Analog+Devices/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Analog Devices"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "LT1722CS5#TRMPBF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOT-5 Analog Devices"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/LT1722CS5%23TRMPBF/Analog+Devices/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=U3(SOT95P237X112-3N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/MAX6006BEUR+T/Analog+Devices/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Analog Devices"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "MAX6006BEUR+T"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOT-23-3 Maxim Integrated"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/MAX6006BEUR+T/Analog+Devices/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=U4(SON65P200X200X80-7N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/TLV76733DRVR/Texas+Instruments/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "TLV76733DRVR"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "WSON-6 Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/TLV76733DRVR/Texas+Instruments/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=U5(IC_TPS63020DSJR)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/TPS63020DSJR/Texas+Instruments/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "TPS63020DSJR"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "VSON-14 Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/TPS63020DSJR/Texas+Instruments/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=U6(IC_BQ25798RQMR)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/BQ25798RQMR/Texas+Instruments/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "BQ25798RQMR"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "VFQFN-29 Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/BQ25798RQMR/Texas+Instruments/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=U7(XCVR_ESP32-S3-WROOM-1U-N16R8)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/ESP32-S3-WROOM-1U-N16R8/Espressif+Systems/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Espressif Systems"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "ESP32-S3-WROOM-1U-N16R8"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/ESP32-S3-WROOM-1U-N16R8/Espressif+Systems/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Add component: Footprint Not Found IC_TXB0108RGYR
+Add component: Footprint Not Found SOT65P210X110-6N
+Added Pin To Net: NetName=2V8 Pin=C4-2
+Added Pin To Net: NetName=2V8 Pin=U2-1
+Added Net: Name=2V8
+Added Pin To Net: NetName=2V Pin=C12-2
+Added Pin To Net: NetName=2V Pin=U3-2
+Added Net: Name=2V
+Added Pin To Net: NetName=3V3 Pin=C23-1
+Added Pin To Net: NetName=3V3 Pin=C25-1
+Added Pin To Net: NetName=3V3 Pin=C39-2
+Added Pin To Net: NetName=3V3 Pin=C41-2
+Added Pin To Net: NetName=3V3 Pin=C61-2
+Added Pin To Net: NetName=3V3 Pin=R10-2
+Added Pin To Net: NetName=3V3 Pin=R20-2
+Added Pin To Net: NetName=3V3 Pin=R21-2
+Added Pin To Net: NetName=3V3 Pin=R22-2
+Added Pin To Net: NetName=3V3 Pin=R23-2
+Added Pin To Net: NetName=3V3 Pin=R24-2
+Added Pin To Net: NetName=3V3 Pin=U4-1
+Added Pin To Net: NetName=3V3 Pin=U7-2
+Added Net: Name=3V3
+Added Pin To Net: NetName=4V Pin=B1-38
+Added Pin To Net: NetName=4V Pin=B1-39
+Added Pin To Net: NetName=4V Pin=C33-2
+Added Pin To Net: NetName=4V Pin=C34-2
+Added Pin To Net: NetName=4V Pin=C35-2
+Added Pin To Net: NetName=4V Pin=C49-2
+Added Pin To Net: NetName=4V Pin=C50-2
+Added Pin To Net: NetName=4V Pin=C51-2
+Added Pin To Net: NetName=4V Pin=R15-1
+Added Pin To Net: NetName=4V Pin=R18-2
+Added Pin To Net: NetName=4V Pin=U5-4
+Added Pin To Net: NetName=4V Pin=U5-5
+Added Net: Name=4V
+Added Pin To Net: NetName=AUX_ANT Pin=B1-59
+Added Pin To Net: NetName=AUX_ANT Pin=C57-2
+Added Pin To Net: NetName=AUX_ANT Pin=C58-1
+Added Net: Name=AUX_ANT
+Added Pin To Net: NetName=BAT+ Pin=C3-2
+Added Pin To Net: NetName=BAT+ Pin=L1-2
+Added Pin To Net: NetName=BAT+ Pin=Q3-1
+Added Pin To Net: NetName=BAT+ Pin=Q3-2
+Added Pin To Net: NetName=BAT+ Pin=Q3-3
+Added Pin To Net: NetName=BAT+ Pin=R14-2
+Added Net: Name=BAT+
+Added Pin To Net: NetName=BOOT_CFG Pin=B1-85
+Added Net: Name=BOOT_CFG
+Added Pin To Net: NetName=C_IN Pin=R29-2
+Added Net: Name=C_IN
+Added Pin To Net: NetName=D_IN Pin=R31-2
+Added Net: Name=D_IN
+Added Pin To Net: NetName=ENABLE Pin=C40-1
+Added Pin To Net: NetName=ENABLE Pin=R20-1
+Added Pin To Net: NetName=ENABLE Pin=SW1-1
+Added Pin To Net: NetName=ENABLE Pin=SW1-1
+Added Pin To Net: NetName=ENABLE Pin=U7-3
+Added Net: Name=ENABLE
+Added Pin To Net: NetName=FLIGHTMODE Pin=B1-54
+Added Net: Name=FLIGHTMODE
+Added Pin To Net: NetName=GND Pin=B1-1
+Added Pin To Net: NetName=GND Pin=B1-2
+Added Pin To Net: NetName=GND Pin=B1-5
+Added Pin To Net: NetName=GND Pin=B1-10
+Added Pin To Net: NetName=GND Pin=B1-14
+Added Pin To Net: NetName=GND Pin=B1-37
+Added Pin To Net: NetName=GND Pin=B1-40
+Added Pin To Net: NetName=GND Pin=B1-41
+Added Pin To Net: NetName=GND Pin=B1-43
+Added Pin To Net: NetName=GND Pin=B1-57
+Added Pin To Net: NetName=GND Pin=B1-58
+Added Pin To Net: NetName=GND Pin=B1-60
+Added Pin To Net: NetName=GND Pin=B1-61
+Added Pin To Net: NetName=GND Pin=B1-64
+Added Pin To Net: NetName=GND Pin=B1-65
+Added Pin To Net: NetName=GND Pin=B1-77
+Added Pin To Net: NetName=GND Pin=B1-78
+Added Pin To Net: NetName=GND Pin=B1-80
+Added Pin To Net: NetName=GND Pin=B1-81
+Added Pin To Net: NetName=GND Pin=B1-93
+Added Pin To Net: NetName=GND Pin=B1-98
+Added Pin To Net: NetName=GND Pin=B1-110
+Added Pin To Net: NetName=GND Pin=B1-118
+Added Pin To Net: NetName=GND Pin=B1-120
+Added Pin To Net: NetName=GND Pin=B1-121
+Added Pin To Net: NetName=GND Pin=B1-122
+Added Pin To Net: NetName=GND Pin=B1-123
+Added Pin To Net: NetName=GND Pin=B1-124
+Added Pin To Net: NetName=GND Pin=B1-125
+Added Pin To Net: NetName=GND Pin=B1-126
+Added Pin To Net: NetName=GND Pin=B1-127
+Added Pin To Net: NetName=GND Pin=B1-128
+Added Pin To Net: NetName=GND Pin=B1-129
+Added Pin To Net: NetName=GND Pin=B1-130
+Added Pin To Net: NetName=GND Pin=B1-131
+Added Pin To Net: NetName=GND Pin=B1-132
+Added Pin To Net: NetName=GND Pin=B1-133
+Added Pin To Net: NetName=GND Pin=B1-134
+Added Pin To Net: NetName=GND Pin=B1-135
+Added Pin To Net: NetName=GND Pin=C1-1
+Added Pin To Net: NetName=GND Pin=C3-1
+Added Pin To Net: NetName=GND Pin=C4-1
+Added Pin To Net: NetName=GND Pin=C5-1
+Added Pin To Net: NetName=GND Pin=C7-1
+Added Pin To Net: NetName=GND Pin=C8-1
+Added Pin To Net: NetName=GND Pin=C9-1
+Added Pin To Net: NetName=GND Pin=C10-1
+Added Pin To Net: NetName=GND Pin=C11-1
+Added Pin To Net: NetName=GND Pin=C12-1
+Added Pin To Net: NetName=GND Pin=C13-1
+Added Pin To Net: NetName=GND Pin=C15-1
+Added Pin To Net: NetName=GND Pin=C16-1
+Added Pin To Net: NetName=GND Pin=C17-1
+Added Pin To Net: NetName=GND Pin=C18-1
+Added Pin To Net: NetName=GND Pin=C19-1
+Added Pin To Net: NetName=GND Pin=C20-1
+Added Pin To Net: NetName=GND Pin=C21-1
+Added Pin To Net: NetName=GND Pin=C22-1
+Added Pin To Net: NetName=GND Pin=C24-2
+Added Pin To Net: NetName=GND Pin=C25-2
+Added Pin To Net: NetName=GND Pin=C26-1
+Added Pin To Net: NetName=GND Pin=C27-1
+Added Pin To Net: NetName=GND Pin=C29-1
+Added Pin To Net: NetName=GND Pin=C30-1
+Added Pin To Net: NetName=GND Pin=C31-1
+Added Pin To Net: NetName=GND Pin=C32-1
+Added Pin To Net: NetName=GND Pin=C33-1
+Added Pin To Net: NetName=GND Pin=C34-1
+Added Pin To Net: NetName=GND Pin=C35-1
+Added Pin To Net: NetName=GND Pin=C36-1
+Added Pin To Net: NetName=GND Pin=C37-1
+Added Pin To Net: NetName=GND Pin=C38-2
+Added Pin To Net: NetName=GND Pin=C39-1
+Added Pin To Net: NetName=GND Pin=C40-2
+Added Pin To Net: NetName=GND Pin=C41-1
+Added Pin To Net: NetName=GND Pin=C42-2
+Added Pin To Net: NetName=GND Pin=C43-2
+Added Pin To Net: NetName=GND Pin=C44-2
+Added Pin To Net: NetName=GND Pin=C46-2
+Added Pin To Net: NetName=GND Pin=C47-2
+Added Pin To Net: NetName=GND Pin=C48-2
+Added Pin To Net: NetName=GND Pin=C49-1
+Added Pin To Net: NetName=GND Pin=C50-1
+Added Pin To Net: NetName=GND Pin=C51-1
+Added Pin To Net: NetName=GND Pin=C52-2
+Added Pin To Net: NetName=GND Pin=C53-1
+Added Pin To Net: NetName=GND Pin=C55-2
+Added Pin To Net: NetName=GND Pin=C56-1
+Added Pin To Net: NetName=GND Pin=C58-2
+Added Pin To Net: NetName=GND Pin=C59-1
+Added Pin To Net: NetName=GND Pin=C60-1
+Added Pin To Net: NetName=GND Pin=C61-1
+Added Pin To Net: NetName=GND Pin=C62-1
+Added Pin To Net: NetName=GND Pin=C63-1
+Added Pin To Net: NetName=GND Pin=C64-1
+Added Pin To Net: NetName=GND Pin=C65-1
+Added Pin To Net: NetName=GND Pin=C66-1
+Added Pin To Net: NetName=GND Pin=C67-1
+Added Pin To Net: NetName=GND Pin=D4-2
+Added Pin To Net: NetName=GND Pin=D5-2
+Added Pin To Net: NetName=GND Pin=R3-2
+Added Pin To Net: NetName=GND Pin=R6-1
+Added Pin To Net: NetName=GND Pin=R8-2
+Added Pin To Net: NetName=GND Pin=R9-1
+Added Pin To Net: NetName=GND Pin=R11-1
+Added Pin To Net: NetName=GND Pin=R12-1
+Added Pin To Net: NetName=GND Pin=R17-1
+Added Pin To Net: NetName=GND Pin=R19-1
+Added Pin To Net: NetName=GND Pin=R26-1
+Added Pin To Net: NetName=GND Pin=R33-1
+Added Pin To Net: NetName=GND Pin=R34-1
+Added Pin To Net: NetName=GND Pin=R35-1
+Added Pin To Net: NetName=GND Pin=SW1-2
+Added Pin To Net: NetName=GND Pin=SW1-2
+Added Pin To Net: NetName=GND Pin=SW2-2
+Added Pin To Net: NetName=GND Pin=SW2-2
+Added Pin To Net: NetName=GND Pin=U2-2
+Added Pin To Net: NetName=GND Pin=U3-1
+Added Pin To Net: NetName=GND Pin=U4-3
+Added Pin To Net: NetName=GND Pin=U4-5
+Added Pin To Net: NetName=GND Pin=U4-7
+Added Pin To Net: NetName=GND Pin=U5-2
+Added Pin To Net: NetName=GND Pin=U5-15
+Added Pin To Net: NetName=GND Pin=U6-13
+Added Pin To Net: NetName=GND Pin=U6-27
+Added Pin To Net: NetName=GND Pin=U7-1
+Added Pin To Net: NetName=GND Pin=U7-40
+Added Pin To Net: NetName=GND Pin=U7-41_1
+Added Pin To Net: NetName=GND Pin=U7-41_2
+Added Pin To Net: NetName=GND Pin=U7-41_3
+Added Pin To Net: NetName=GND Pin=U7-41_4
+Added Pin To Net: NetName=GND Pin=U7-41_5
+Added Pin To Net: NetName=GND Pin=U7-41_6
+Added Pin To Net: NetName=GND Pin=U7-41_7
+Added Pin To Net: NetName=GND Pin=U7-41_8
+Added Pin To Net: NetName=GND Pin=U7-41_9
+Added Net: Name=GND
+Added Pin To Net: NetName=GNSS_ANT Pin=B1-79
+Added Pin To Net: NetName=GNSS_ANT Pin=C45-2
+Added Pin To Net: NetName=GNSS_ANT Pin=C52-1
+Added Net: Name=GNSS_ANT
+Added Pin To Net: NetName=IO_0 Pin=C38-1
+Added Pin To Net: NetName=IO_0 Pin=SW2-1
+Added Pin To Net: NetName=IO_0 Pin=SW2-1
+Added Pin To Net: NetName=IO_0 Pin=U7-27
+Added Net: Name=IO_0
+Added Pin To Net: NetName=MAIN_ANT Pin=B1-82
+Added Pin To Net: NetName=MAIN_ANT Pin=C54-2
+Added Pin To Net: NetName=MAIN_ANT Pin=C55-1
+Added Net: Name=MAIN_ANT
+Added Pin To Net: NetName=NetB1_11 Pin=B1-11
+Added Net: Name=NetB1_11
+Added Pin To Net: NetName=NetC2_1 Pin=C2-1
+Added Net: Name=NetC2_1
+Added Pin To Net: NetName=NetC2_2 Pin=C2-2
+Added Pin To Net: NetName=NetC2_2 Pin=L1-1
+Added Net: Name=NetC2_2
+Added Pin To Net: NetName=NetC5_2 Pin=C5-2
+Added Pin To Net: NetName=NetC5_2 Pin=Q1-5_9
+Added Pin To Net: NetName=NetC5_2 Pin=Q1-5_9
+Added Pin To Net: NetName=NetC5_2 Pin=Q1-5_9
+Added Pin To Net: NetName=NetC5_2 Pin=Q1-5_9
+Added Pin To Net: NetName=NetC5_2 Pin=Q1-5_9
+Added Pin To Net: NetName=NetC5_2 Pin=Q1-5_9
+Added Pin To Net: NetName=NetC5_2 Pin=Q1-5_9
+Added Pin To Net: NetName=NetC5_2 Pin=Q1-5_9
+Added Pin To Net: NetName=NetC5_2 Pin=U6-9
+Added Net: Name=NetC5_2
+Added Pin To Net: NetName=NetC6_1 Pin=C6-1
+Added Pin To Net: NetName=NetC6_1 Pin=D1-1
+Added Pin To Net: NetName=NetC6_1 Pin=Q1-4
+Added Pin To Net: NetName=NetC6_1 Pin=Q2-4
+Added Pin To Net: NetName=NetC6_1 Pin=R2-1
+Added Net: Name=NetC6_1
+Added Pin To Net: NetName=NetC6_2 Pin=C6-2
+Added Pin To Net: NetName=NetC6_2 Pin=D1-2
+Added Pin To Net: NetName=NetC6_2 Pin=Q1-1
+Added Pin To Net: NetName=NetC6_2 Pin=Q1-2
+Added Pin To Net: NetName=NetC6_2 Pin=Q1-3
+Added Pin To Net: NetName=NetC6_2 Pin=Q2-1
+Added Pin To Net: NetName=NetC6_2 Pin=Q2-2
+Added Pin To Net: NetName=NetC6_2 Pin=Q2-3
+Added Net: Name=NetC6_2
+Added Pin To Net: NetName=NetC11_2 Pin=C11-2
+Added Net: Name=NetC11_2
+Added Pin To Net: NetName=NetC14_1 Pin=C14-1
+Added Pin To Net: NetName=NetC14_1 Pin=L2-2
+Added Pin To Net: NetName=NetC14_1 Pin=U6-28
+Added Net: Name=NetC14_1
+Added Pin To Net: NetName=NetC14_2 Pin=C14-2
+Added Pin To Net: NetName=NetC14_2 Pin=U6-4
+Added Net: Name=NetC14_2
+Added Pin To Net: NetName=NetC16_2 Pin=C16-2
+Added Pin To Net: NetName=NetC16_2 Pin=C17-2
+Added Pin To Net: NetName=NetC16_2 Pin=C18-2
+Added Pin To Net: NetName=NetC16_2 Pin=C19-2
+Added Pin To Net: NetName=NetC16_2 Pin=C20-2
+Added Pin To Net: NetName=NetC16_2 Pin=C21-2
+Added Pin To Net: NetName=NetC16_2 Pin=U6-25
+Added Net: Name=NetC16_2
+Added Pin To Net: NetName=NetC23_2 Pin=C23-2
+Added Pin To Net: NetName=NetC23_2 Pin=R10-1
+Added Pin To Net: NetName=NetC23_2 Pin=R12-2
+Added Pin To Net: NetName=NetC23_2 Pin=U4-2
+Added Net: Name=NetC23_2
+Added Pin To Net: NetName=NetC26_2 Pin=C26-2
+Added Pin To Net: NetName=NetC26_2 Pin=C27-2
+Added Pin To Net: NetName=NetC26_2 Pin=Q3-5_9
+Added Pin To Net: NetName=NetC26_2 Pin=Q3-5_9
+Added Pin To Net: NetName=NetC26_2 Pin=Q3-5_9
+Added Pin To Net: NetName=NetC26_2 Pin=Q3-5_9
+Added Pin To Net: NetName=NetC26_2 Pin=Q3-5_9
+Added Pin To Net: NetName=NetC26_2 Pin=Q3-5_9
+Added Pin To Net: NetName=NetC26_2 Pin=Q3-5_9
+Added Pin To Net: NetName=NetC26_2 Pin=Q3-5_9
+Added Pin To Net: NetName=NetC26_2 Pin=U6-22
+Added Pin To Net: NetName=NetC26_2 Pin=U6-23
+Added Net: Name=NetC26_2
+Added Pin To Net: NetName=NetC28_1 Pin=C28-1
+Added Pin To Net: NetName=NetC28_1 Pin=U6-19
+Added Net: Name=NetC28_1
+Added Pin To Net: NetName=NetC28_2 Pin=C28-2
+Added Pin To Net: NetName=NetC28_2 Pin=L2-1
+Added Pin To Net: NetName=NetC28_2 Pin=U6-26
+Added Net: Name=NetC28_2
+Added Pin To Net: NetName=NetC29_2 Pin=C29-2
+Added Pin To Net: NetName=NetC29_2 Pin=R14-1
+Added Pin To Net: NetName=NetC29_2 Pin=U6-18
+Added Net: Name=NetC29_2
+Added Pin To Net: NetName=NetC37_2 Pin=C37-2
+Added Pin To Net: NetName=NetC37_2 Pin=U5-1
+Added Pin To Net: NetName=NetC37_2 Pin=U5-12
+Added Pin To Net: NetName=NetC37_2 Pin=U5-13
+Added Net: Name=NetC37_2
+Added Pin To Net: NetName=NetC43_1 Pin=C43-1
+Added Pin To Net: NetName=NetC43_1 Pin=C44-1
+Added Pin To Net: NetName=NetC43_1 Pin=L4-1
+Added Pin To Net: NetName=NetC43_1 Pin=R25-1
+Added Net: Name=NetC43_1
+Added Pin To Net: NetName=NetC45_1 Pin=C45-1
+Added Pin To Net: NetName=NetC45_1 Pin=C53-2
+Added Pin To Net: NetName=NetC45_1 Pin=L4-2
+Added Net: Name=NetC45_1
+Added Pin To Net: NetName=NetC54_1 Pin=C54-1
+Added Pin To Net: NetName=NetC54_1 Pin=C56-2
+Added Net: Name=NetC54_1
+Added Pin To Net: NetName=NetC57_1 Pin=C57-1
+Added Pin To Net: NetName=NetC57_1 Pin=C59-2
+Added Net: Name=NetC57_1
+Added Pin To Net: NetName=NetD2_2 Pin=D2-2
+Added Pin To Net: NetName=NetD2_2 Pin=R5-1
+Added Net: Name=NetD2_2
+Added Pin To Net: NetName=NetD3_1 Pin=D3-1
+Added Pin To Net: NetName=NetD3_1 Pin=R13-1
+Added Net: Name=NetD3_1
+Added Pin To Net: NetName=NetD3_2 Pin=D3-2
+Added Pin To Net: NetName=NetD3_2 Pin=U6-1
+Added Net: Name=NetD3_2
+Added Pin To Net: NetName=NetD4_1 Pin=D4-1
+Added Pin To Net: NetName=NetD4_1 Pin=R27-1
+Added Net: Name=NetD4_1
+Added Pin To Net: NetName=NetD5_1 Pin=D5-1
+Added Pin To Net: NetName=NetD5_1 Pin=R28-1
+Added Net: Name=NetD5_1
+Added Pin To Net: NetName=NetJ1_1 Pin=R16-1
+Added Pin To Net: NetName=NetJ1_1 Pin=R17-2
+Added Pin To Net: NetName=NetJ1_1 Pin=U6-16
+Added Net: Name=NetJ1_1
+Added Pin To Net: NetName=NetJ2_A6 Pin=U7-13
+Added Net: Name=NetJ2_A6
+Added Pin To Net: NetName=NetJ2_A7 Pin=U7-14
+Added Net: Name=NetJ2_A7
+Added Pin To Net: NetName=NetJ3_02 Pin=U7-37
+Added Net: Name=NetJ3_02
+Added Pin To Net: NetName=NetJ3_03 Pin=U7-36
+Added Net: Name=NetJ3_03
+Added Pin To Net: NetName=NetL3_1 Pin=L3-1
+Added Pin To Net: NetName=NetL3_1 Pin=U5-8
+Added Pin To Net: NetName=NetL3_1 Pin=U5-9
+Added Net: Name=NetL3_1
+Added Pin To Net: NetName=NetL3_2 Pin=L3-2
+Added Pin To Net: NetName=NetL3_2 Pin=U5-6
+Added Pin To Net: NetName=NetL3_2 Pin=U5-7
+Added Net: Name=NetL3_2
+Added Pin To Net: NetName=NETLIGHT Pin=B1-51
+Added Pin To Net: NetName=NETLIGHT Pin=R28-2
+Added Net: Name=NETLIGHT
+Added Pin To Net: NetName=NetQ2_5_9 Pin=Q2-5_9
+Added Pin To Net: NetName=NetQ2_5_9 Pin=Q2-5_9
+Added Pin To Net: NetName=NetQ2_5_9 Pin=Q2-5_9
+Added Pin To Net: NetName=NetQ2_5_9 Pin=Q2-5_9
+Added Pin To Net: NetName=NetQ2_5_9 Pin=Q2-5_9
+Added Pin To Net: NetName=NetQ2_5_9 Pin=Q2-5_9
+Added Pin To Net: NetName=NetQ2_5_9 Pin=Q2-5_9
+Added Pin To Net: NetName=NetQ2_5_9 Pin=Q2-5_9
+Added Pin To Net: NetName=NetQ2_5_9 Pin=U6-2
+Added Pin To Net: NetName=NetQ2_5_9 Pin=U6-3
+Added Net: Name=NetQ2_5_9
+Added Pin To Net: NetName=NetQ3_4 Pin=Q3-4
+Added Pin To Net: NetName=NetQ3_4 Pin=U6-24
+Added Net: Name=NetQ3_4
+Added Pin To Net: NetName=NetQ4_1 Pin=R32-2
+Added Pin To Net: NetName=NetQ4_1 Pin=R33-2
+Added Net: Name=NetQ4_1
+Added Pin To Net: NetName=NetR1_1 Pin=R1-1
+Added Pin To Net: NetName=NetR1_1 Pin=U2-4
+Added Net: Name=NetR1_1
+Added Pin To Net: NetName=NetR2_2 Pin=R2-2
+Added Pin To Net: NetName=NetR2_2 Pin=U6-11
+Added Net: Name=NetR2_2
+Added Pin To Net: NetName=NetR3_1 Pin=R3-1
+Added Pin To Net: NetName=NetR3_1 Pin=U6-20
+Added Net: Name=NetR3_1
+Added Pin To Net: NetName=NetR4_1 Pin=R4-1
+Added Pin To Net: NetName=NetR4_1 Pin=R6-2
+Added Pin To Net: NetName=NetR4_1 Pin=U6-17
+Added Net: Name=NetR4_1
+Added Pin To Net: NetName=NetR5_2 Pin=R5-2
+Added Net: Name=NetR5_2
+Added Pin To Net: NetName=NetR9_2 Pin=R9-2
+Added Net: Name=NetR9_2
+Added Pin To Net: NetName=NetR11_2 Pin=R11-2
+Added Net: Name=NetR11_2
+Added Pin To Net: NetName=NetR18_1 Pin=R18-1
+Added Pin To Net: NetName=NetR18_1 Pin=R19-2
+Added Pin To Net: NetName=NetR18_1 Pin=U5-3
+Added Net: Name=NetR18_1
+Added Pin To Net: NetName=NetR24_1 Pin=R24-1
+Added Pin To Net: NetName=NetR24_1 Pin=U6-21
+Added Net: Name=NetR24_1
+Added Pin To Net: NetName=NetR32_1 Pin=R32-1
+Added Pin To Net: NetName=NetR32_1 Pin=U7-4
+Added Net: Name=NetR32_1
+Added Pin To Net: NetName=NetR34_2 Pin=R34-2
+Added Net: Name=NetR34_2
+Added Pin To Net: NetName=NetR35_2 Pin=R35-2
+Added Net: Name=NetR35_2
+Added Pin To Net: NetName=NetU6_6 Pin=U6-6
+Added Net: Name=NetU6_6
+Added Pin To Net: NetName=NetU6_7 Pin=U6-7
+Added Net: Name=NetU6_7
+Added Pin To Net: NetName=NetU6_12 Pin=U6-12
+Added Net: Name=NetU6_12
+Added Pin To Net: NetName=NetU6_14 Pin=U6-14
+Added Pin To Net: NetName=NetU6_14 Pin=U7-8
+Added Net: Name=NetU6_14
+Added Pin To Net: NetName=NetU6_15 Pin=U6-15
+Added Pin To Net: NetName=NetU6_15 Pin=U7-9
+Added Net: Name=NetU6_15
+Added Pin To Net: NetName=NetU7_6 Pin=U7-6
+Added Net: Name=NetU7_6
+Added Pin To Net: NetName=NetU7_7 Pin=U7-7
+Added Net: Name=NetU7_7
+Added Pin To Net: NetName=NetU7_10 Pin=U7-10
+Added Net: Name=NetU7_10
+Added Pin To Net: NetName=NetU7_11 Pin=U7-11
+Added Net: Name=NetU7_11
+Added Pin To Net: NetName=NetU7_33 Pin=U7-33
+Added Net: Name=NetU7_33
+Added Pin To Net: NetName=NREST Pin=B1-4
+Added Net: Name=NREST
+Added Pin To Net: NetName=NTC Pin=R7-1
+Added Pin To Net: NetName=NTC Pin=R8-1
+Added Net: Name=NTC
+Added Pin To Net: NetName=PG Pin=R15-2
+Added Pin To Net: NetName=PG Pin=U5-14
+Added Net: Name=PG
+Added Pin To Net: NetName=PWRKEY Pin=B1-3
+Added Pin To Net: NetName=PWRKEY Pin=C67-2
+Added Pin To Net: NetName=PWRKEY Pin=R26-2
+Added Net: Name=PWRKEY
+Added Pin To Net: NetName=R_IN Pin=R30-2
+Added Net: Name=R_IN
+Added Pin To Net: NetName=REGN Pin=C15-2
+Added Pin To Net: NetName=REGN Pin=C22-2
+Added Pin To Net: NetName=REGN Pin=D2-1
+Added Pin To Net: NetName=REGN Pin=R4-2
+Added Pin To Net: NetName=REGN Pin=R7-2
+Added Pin To Net: NetName=REGN Pin=R13-2
+Added Pin To Net: NetName=REGN Pin=R16-2
+Added Pin To Net: NetName=REGN Pin=U6-5
+Added Net: Name=REGN
+Added Pin To Net: NetName=SCL Pin=R21-1
+Added Pin To Net: NetName=SCL Pin=U7-20
+Added Net: Name=SCL
+Added Pin To Net: NetName=SDA Pin=R22-1
+Added Pin To Net: NetName=SDA Pin=U7-19
+Added Net: Name=SDA
+Added Pin To Net: NetName=SIM_CLK Pin=B1-18
+Added Pin To Net: NetName=SIM_CLK Pin=C65-2
+Added Pin To Net: NetName=SIM_CLK Pin=R29-1
+Added Net: Name=SIM_CLK
+Added Pin To Net: NetName=SIM_IO Pin=B1-17
+Added Pin To Net: NetName=SIM_IO Pin=C63-2
+Added Pin To Net: NetName=SIM_IO Pin=R31-1
+Added Net: Name=SIM_IO
+Added Pin To Net: NetName=SIM_RST Pin=B1-19
+Added Pin To Net: NetName=SIM_RST Pin=C64-2
+Added Pin To Net: NetName=SIM_RST Pin=R30-1
+Added Net: Name=SIM_RST
+Added Pin To Net: NetName=STATUS Pin=B1-49
+Added Pin To Net: NetName=STATUS Pin=R27-2
+Added Net: Name=STATUS
+Added Pin To Net: NetName=UART_DTR Pin=B1-72
+Added Net: Name=UART_DTR
+Added Pin To Net: NetName=UART_RI Pin=B1-69
+Added Net: Name=UART_RI
+Added Pin To Net: NetName=UART_RXD Pin=B1-68
+Added Pin To Net: NetName=UART_RXD Pin=C62-2
+Added Net: Name=UART_RXD
+Added Pin To Net: NetName=UART_TXD Pin=B1-71
+Added Net: Name=UART_TXD
+Added Pin To Net: NetName=User_Button Pin=C42-1
+Added Pin To Net: NetName=User_Button Pin=R23-1
+Added Pin To Net: NetName=User_Button Pin=U7-32
+Added Net: Name=User_Button
+Added Pin To Net: NetName=VDD_1V8 Pin=B1-15
+Added Pin To Net: NetName=VDD_1V8 Pin=C60-2
+Added Net: Name=VDD_1V8
+Added Pin To Net: NetName=VDD_3V Pin=B1-44
+Added Pin To Net: NetName=VDD_3V Pin=R25-2
+Added Net: Name=VDD_3V
+Added Pin To Net: NetName=VDD_4V2 Pin=B1-62
+Added Pin To Net: NetName=VDD_4V2 Pin=B1-63
+Added Pin To Net: NetName=VDD_4V2 Pin=C46-1
+Added Pin To Net: NetName=VDD_4V2 Pin=C47-1
+Added Pin To Net: NetName=VDD_4V2 Pin=C48-1
+Added Net: Name=VDD_4V2
+Added Pin To Net: NetName=VSIM Pin=B1-20
+Added Pin To Net: NetName=VSIM Pin=C66-2
+Added Net: Name=VSIM
+Added Pin To Net: NetName=Vsys Pin=C1-2
+Added Pin To Net: NetName=Vsys Pin=C7-2
+Added Pin To Net: NetName=Vsys Pin=C8-2
+Added Pin To Net: NetName=Vsys Pin=C9-2
+Added Pin To Net: NetName=Vsys Pin=C10-2
+Added Pin To Net: NetName=Vsys Pin=C13-2
+Added Pin To Net: NetName=Vsys Pin=C24-1
+Added Pin To Net: NetName=Vsys Pin=C30-2
+Added Pin To Net: NetName=Vsys Pin=C31-2
+Added Pin To Net: NetName=Vsys Pin=C32-2
+Added Pin To Net: NetName=Vsys Pin=C36-2
+Added Pin To Net: NetName=Vsys Pin=R1-2
+Added Pin To Net: NetName=Vsys Pin=U2-3
+Added Pin To Net: NetName=Vsys Pin=U3-3
+Added Pin To Net: NetName=Vsys Pin=U4-4
+Added Pin To Net: NetName=Vsys Pin=U4-6
+Added Pin To Net: NetName=Vsys Pin=U5-10
+Added Pin To Net: NetName=Vsys Pin=U5-11
+Added Pin To Net: NetName=Vsys Pin=U6-29
+Added Net: Name=Vsys
+Added Class: Name=GSM
+Added Class: Name=MCU
+Added Class: Name=POWER
+Added Class: Name=TopSheet
+Added Rule: Name=Schematic Supply Nets
+Added Rule: Name=Schematic Supply Nets_1
+Added Rule: Name=Schematic Supply Nets_2
+Added Rule: Name=Schematic Supply Nets_3
+Added Rule: Name=Schematic Supply Nets_4
